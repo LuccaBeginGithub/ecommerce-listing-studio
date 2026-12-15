@@ -1,0 +1,4 @@
+interface:
+  display_name: "E-commerce Listing"
+  short_description: "Create and review marketplace listings in a local workbench"
+  default_prompt: "Use $ecommerce-listing to prepare a batch using my supplier table and the requested marketplaces and languages."

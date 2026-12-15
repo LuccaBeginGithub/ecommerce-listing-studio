@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>上品工作台</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="shell bar">
+<a class="brand" href="/">上品工作台</a>
+<nav><button id="progress" type="button">商品进度</button><button id="results" type="button">批次结果</button></nav>
+<label class="run-select">批次 <select id="runs"></select></label>
+</div></header>
+<main class="shell">
+<p class="notice" id="notice" role="status" hidden></p>
+<section id="welcome" class="empty"><h1>上品工作台</h1><p>在 Agent 对话中提交供应商表格并说明平台、站点、语言和要求。任务开始后，进度会在这里显示。</p></section>
+<section id="work" hidden>
+<div class="heading"><div><p id="counts" class="eyebrow"></p><h1 id="title"></h1></div><div class="actions"><button id="export" class="primary" type="button" disabled>导出已确认</button></div></div>
+<div class="filters" id="filters"><label>平台 <select id="platform"></select></label><label>语言 <select id="language"></select></label></div>
+<div id="workspace" class="layout"><aside id="products" aria-label="商品状态"></aside><article id="detail" class="detail"></article></div>
+<article id="output" class="detail" hidden></article>
+</section></main>
+<dialog id="editor"><form id="dialog-form" method="dialog"><div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" id="close" aria-label="关闭">×</button></div><div id="dialog-body"></div><div id="dialog-actions" class="actions"></div></form></dialog>
+</body>
+</html>

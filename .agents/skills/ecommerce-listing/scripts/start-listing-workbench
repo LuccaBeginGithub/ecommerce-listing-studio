@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -eu
+
+script_dir="$(cd "$(dirname "$0")" && pwd)"
+python="${LISTING_PYTHON:-python3}"
+bundled="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"
+if [ -z "${LISTING_PYTHON:-}" ] && ! "$python" -c 'import openpyxl, PIL' 2>/dev/null && [ -x "$bundled" ]; then
+  python="$bundled"
+fi
+exec "$python" "$script_dir/workbench.py" "$@"

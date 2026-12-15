@@ -1,0 +1,26 @@
+.listing-workbench/
+.playwright-mcp/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local supplier records, trial runs and unpacked test copies
+/supplier_inputs/
+/listing-poc-input/
+/single-product-poc/
+/abo-remaining-poc/
+/ecommerce-listing 2/
+/*.xlsx
+/*.csv
+/*.tsv
+/*.zip
+!/ecommerce-listing.zip
+
+# Historical batch exports stay in the local workspace.
+/outputs/

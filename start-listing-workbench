@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -eu
+project="$(cd "$(dirname "$0")" && pwd)"
+exec "$project/.agents/skills/ecommerce-listing/scripts/start-listing-workbench" --workspace "$project" "$@"

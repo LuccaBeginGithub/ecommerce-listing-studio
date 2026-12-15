@@ -1,0 +1,343 @@
+{
+  "B078JGHZT3": {
+    "images": [
+      {
+        "file": "b078jghzt3-hero.jpg",
+        "role": "hero"
+      },
+      {
+        "file": "b078jghzt3-lifestyle.jpg",
+        "role": "lifestyle"
+      },
+      {
+        "file": "b078jghzt3-marketing.png",
+        "role": "lifestyle",
+        "marketing": true,
+        "language": "en-US",
+        "caption": "Hand-dipped reactive glaze",
+        "base_file": "b078jghzt3-lifestyle.jpg"
+      }
+    ],
+    "drafts": {
+      "shopify": {
+        "category_id": "",
+        "category_path": "",
+        "category_source": "",
+        "notes": [
+          "Confirm seller category and required attributes."
+        ],
+        "item_specifics": [
+          {
+            "name": "Brand",
+            "value": "Stone & Beam"
+          },
+          {
+            "name": "Color",
+            "value": "Teal / white / tan"
+          },
+          {
+            "name": "Material",
+            "value": "Ceramic porcelain"
+          },
+          {
+            "name": "Dimensions",
+            "value": "4.5 × 4.5 × 7.38 in"
+          }
+        ],
+        "tags": [
+          "Reactive-glaze ceramic flower vase",
+          "Teal / white / tan",
+          "Stone & Beam"
+        ],
+        "seo_title": "Stone & Beam Reactive-Glaze Ceramic Vase, Teal",
+        "seo_description": "A teal reactive glaze meets a soft white base on this rounded Stone & Beam vase. The hand-dipped finish adds a visible transition of color. The ceramic porcelain vase measures 4.5 × 4.5 × 7.38 inches.",
+        "bullets": [
+          "Hand-dipped reactive glaze",
+          "Teal, white, and tan finish",
+          "Ceramic porcelain construction",
+          "4.5 × 4.5 × 7.38 in"
+        ],
+        "title": "Stone & Beam Reactive-Glaze Ceramic Vase, Teal",
+        "description": "A teal reactive glaze meets a soft white base on this rounded Stone & Beam vase. The hand-dipped finish adds a visible transition of color. The ceramic porcelain vase measures 4.5 × 4.5 × 7.38 inches."
+      },
+      "ebay": {
+        "category_id": "101415",
+        "category_path": "Home & Garden > Home Décor > Vases",
+        "category_source": "https://www.ebay.com/b/Vases/101415/bn_2313477",
+        "notes": [
+          "Confirm seller category and required attributes."
+        ],
+        "item_specifics": [
+          {
+            "name": "Brand",
+            "value": "Stone & Beam"
+          },
+          {
+            "name": "Color",
+            "value": "Teal / white / tan"
+          },
+          {
+            "name": "Material",
+            "value": "Ceramic porcelain"
+          },
+          {
+            "name": "Dimensions",
+            "value": "4.5 × 4.5 × 7.38 in"
+          }
+        ],
+        "tags": [],
+        "seo_title": "",
+        "seo_description": "",
+        "bullets": [],
+        "title": "Stone & Beam Teal Reactive-Glaze Ceramic Vase, 7.38 in, AMZ18-37",
+        "description": "Stone & Beam ceramic porcelain vase with a hand-dipped reactive glaze, teal, white and tan tones, and a 4.5 × 4.5 × 7.38 in footprint and height. Model AMZ18-37."
+      }
+    },
+    "attribution": {
+      "dataset": "Amazon Berkeley Objects",
+      "creator": "Amazon.com, Inc.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "metadata": "https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/listings/metadata/listings_0.json.gz",
+      "original_images": [
+        {
+          "id": "81p1zx67LuL",
+          "url": "https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/images/original/11/1126ac72.jpg",
+          "width": 2560,
+          "height": 2560,
+          "view": "Front view"
+        },
+        {
+          "id": "91ZyMfodR6L",
+          "url": "https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/images/original/ba/bae86e42.jpg",
+          "width": 2560,
+          "height": 2560,
+          "view": "Glaze detail"
+        }
+      ]
+    }
+  },
+  "B075D9TBDL": {
+    "images": [
+      {
+        "file": "b075d9tbdl-hero.jpg",
+        "role": "hero"
+      },
+      {
+        "file": "b075d9tbdl-lifestyle.jpg",
+        "role": "lifestyle"
+      },
+      {
+        "file": "b075d9tbdl-marketing.png",
+        "role": "lifestyle",
+        "marketing": true,
+        "language": "en-US",
+        "caption": "Stainless steel. Clean lines.",
+        "base_file": "b075d9tbdl-lifestyle.jpg"
+      }
+    ],
+    "drafts": {
+      "shopify": {
+        "category_id": "",
+        "category_path": "",
+        "category_source": "",
+        "notes": [
+          "Confirm seller category and required attributes."
+        ],
+        "item_specifics": [
+          {
+            "name": "Brand",
+            "value": "AmazonBasics"
+          },
+          {
+            "name": "Color",
+            "value": "Silver / black"
+          },
+          {
+            "name": "Material",
+            "value": "Stainless steel"
+          }
+        ],
+        "tags": [
+          "Stainless steel tumbler",
+          "Silver / black",
+          "AmazonBasics"
+        ],
+        "seo_title": "AmazonBasics Stainless Steel Tumbler, Silver and Black",
+        "seo_description": "Brushed silver stainless steel pairs with a black base in a clean, simple design. The open top keeps everyday bathroom essentials within reach on the vanity.",
+        "bullets": [
+          "Stainless steel body",
+          "Open-top design",
+          "Silver exterior with a contrasting black base"
+        ],
+        "title": "AmazonBasics Stainless Steel Tumbler, Silver and Black",
+        "description": "Brushed silver stainless steel pairs with a black base in a clean, simple design. The open top keeps everyday bathroom essentials within reach on the vanity."
+      },
+      "ebay": {
+        "category_id": "",
+        "category_path": "",
+        "category_source": "",
+        "notes": [
+          "Confirm seller category and required attributes."
+        ],
+        "item_specifics": [
+          {
+            "name": "Brand",
+            "value": "AmazonBasics"
+          },
+          {
+            "name": "Color",
+            "value": "Silver / black"
+          },
+          {
+            "name": "Material",
+            "value": "Stainless steel"
+          }
+        ],
+        "tags": [],
+        "seo_title": "",
+        "seo_description": "",
+        "bullets": [],
+        "title": "AmazonBasics Stainless Steel Open-Top Tumbler, Silver and Black",
+        "description": "AmazonBasics open-top stainless steel tumbler in silver with a black base. Capacity and dimensions are unspecified."
+      }
+    },
+    "attribution": {
+      "dataset": "Amazon Berkeley Objects",
+      "creator": "Amazon.com, Inc.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "metadata": "https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/listings/metadata/listings_2.json.gz",
+      "original_images": [
+        {
+          "id": "71VY5KzzYFL",
+          "url": "https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/images/original/85/8555220c.jpg",
+          "width": 1176,
+          "height": 1959,
+          "view": "Front view"
+        },
+        {
+          "id": "711FwG39KRL",
+          "url": "https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/images/original/db/db5d7540.jpg",
+          "width": 1857,
+          "height": 1468,
+          "view": "Top and side view"
+        }
+      ]
+    }
+  },
+  "B07RHSN7L6": {
+    "images": [
+      {
+        "file": "b07rhsn7l6-hero.jpg",
+        "role": "hero"
+      },
+      {
+        "file": "b07rhsn7l6-lifestyle.jpg",
+        "role": "lifestyle"
+      },
+      {
+        "file": "b07rhsn7l6-marketing.png",
+        "role": "lifestyle",
+        "marketing": true,
+        "language": "en-US",
+        "caption": "A floating frame for a favorite photo",
+        "base_file": "b07rhsn7l6-lifestyle.jpg"
+      }
+    ],
+    "drafts": {
+      "shopify": {
+        "category_id": "",
+        "category_path": "",
+        "category_source": "",
+        "notes": [
+          "Confirm seller category and required attributes."
+        ],
+        "item_specifics": [
+          {
+            "name": "Brand",
+            "value": "AmazonBasics"
+          },
+          {
+            "name": "Color",
+            "value": "Black"
+          },
+          {
+            "name": "Material",
+            "value": "Glass panes"
+          },
+          {
+            "name": "Dimensions",
+            "value": "Fits 5 × 7 in photos"
+          }
+        ],
+        "tags": [
+          "Wedge floating picture frame",
+          "Black",
+          "AmazonBasics"
+        ],
+        "seo_title": "AmazonBasics Black Wedge Floating Frame, 5 × 7 in",
+        "seo_description": "A slim black wedge frame gives a 5 × 7-inch photo a floating presentation between two glass panes. Set the frame on a console or shelf to display a favorite image.",
+        "bullets": [
+          "Fits a 5 × 7 in photo",
+          "Two glass panes",
+          "Slim black wedge profile"
+        ],
+        "title": "AmazonBasics Black Wedge Floating Frame, 5 × 7 in",
+        "description": "A slim black wedge frame gives a 5 × 7-inch photo a floating presentation between two glass panes. Set the frame on a console or shelf to display a favorite image."
+      },
+      "ebay": {
+        "category_id": "79654",
+        "category_path": "Home & Garden > Home Décor > Photo & Picture Frames",
+        "category_source": "https://www.ebay.com/b/Picture-Frames/79654/bn_2313864",
+        "notes": [
+          "Confirm seller category and required attributes."
+        ],
+        "item_specifics": [
+          {
+            "name": "Brand",
+            "value": "AmazonBasics"
+          },
+          {
+            "name": "Color",
+            "value": "Black"
+          },
+          {
+            "name": "Material",
+            "value": "Glass panes"
+          },
+          {
+            "name": "Dimensions",
+            "value": "Fits 5 × 7 in photos"
+          }
+        ],
+        "tags": [],
+        "seo_title": "",
+        "seo_description": "",
+        "bullets": [],
+        "title": "AmazonBasics Black Wedge Floating Picture Frame, 5 x 7 in, 1005228-040-A60",
+        "description": "Black AmazonBasics wedge floating picture frame with two glass panes. Fits a 5 × 7-inch photo. Model 1005228-040-A60."
+      }
+    },
+    "attribution": {
+      "dataset": "Amazon Berkeley Objects",
+      "creator": "Amazon.com, Inc.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "metadata": "https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/listings/metadata/listings_0.json.gz",
+      "original_images": [
+        {
+          "id": "91ph6QHvVmL",
+          "url": "https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/images/original/16/16a5bad2.jpg",
+          "width": 2560,
+          "height": 2560,
+          "view": "Front view"
+        },
+        {
+          "id": "71VPXJUbNpL",
+          "url": "https://amazon-berkeley-objects.s3.us-east-1.amazonaws.com/images/original/a1/a1889b61.jpg",
+          "width": 2560,
+          "height": 2560,
+          "view": "Rear view"
+        }
+      ]
+    }
+  }
+}
